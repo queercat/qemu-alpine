@@ -1,7 +1,7 @@
 #!/bin/bash
 
 URL_DISTR="https://dl-cdn.alpinelinux.org/alpine/v3.18/releases/aarch64/alpine-virt-3.18.3-aarch64.iso"
-URL_EFI="http://ftp.de.debian.org/debian/pool/main/e/edk2/qemu-efi-aarch64_2024.11-2_all.deb"
+URL_EFI="http://ftp.us.debian.org/debian/pool/main/e/edk2/qemu-efi-aarch64_2025.08.01-6_all.deb"
 
 DISK_NAME="alpine.aarch64.qcow2"
 DISK_SIZE="8G"
